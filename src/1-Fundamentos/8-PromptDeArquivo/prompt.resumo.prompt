@@ -1,0 +1,1 @@
+Resuma o texto abaixo em {{$maxPalavras}} palavras:\n\n{{$texto}}
