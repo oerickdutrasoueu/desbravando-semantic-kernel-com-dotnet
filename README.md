@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.jpg" alt="Desbravando Semantic Kernel — .NET · Ollama" width="100%" />
+</p>
+
 # Desbravando o Semantic Kernel com .NET
 
 Repositório oficial da série de artigos sobre [Semantic Kernel](https://github.com/microsoft/semantic-kernel) com **.NET 9** e modelos de linguagem executados **localmente via Ollama**.
